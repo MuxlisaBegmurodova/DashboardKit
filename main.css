@@ -1,0 +1,57 @@
+body {
+    background-color: #f1f2f7;
+}
+
+/*carosel*/
+.carosel-text h2 {
+    font-family: sans-serif;
+
+}
+
+.text {
+    font-size: 20px;
+}
+
+
+
+
+.pasga {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+
+.joy {
+    margin-bottom: 30px;
+}
+
+/*input*/
+
+.orqafon {
+    background-color: #fff;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.orqafon2 {
+    background-color: #fff;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+}
+
+.orqafon3 {
+    background-color: #fff;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: -60px;
+
+
+}
